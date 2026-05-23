@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal Strength Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    
+  <main class="app-shell">
+    <section class="card">
+      <p class="eyebrow">Signal strength simulator</p>
+      <h1>Location + network</h1>
+
+      <div class="controls">
+        <button id="locationBtn" type="button">Use my location</button>
+        <label class="network-label" for="networkSelect">
+          Network
+          <select id="networkSelect">
+            <option value="5g">5G</option>
+            <option value="4g">4G LTE</option>
+            <option value="3g">3G</option>
+            <option value="2g">2G</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="readout">
+        <div>
+          <span class="label">Location</span>
+          <p id="locationText" class="value">Waiting for location...</p>
+        </div>
+        <div>
+          <span class="label">Nearest tower</span>
+          <p id="towerText" class="value">—</p>
+        </div>
+        <div>
+          <span class="label">Distance to tower</span>
+          <p id="distanceText" class="value">—</p>
+        </div>
+        <div>
+          <span class="label">Signal strength</span>
+          <p id="signalText" class="signal-value">--%</p>
+        </div>
+      </div>
+
+      <div class="signal-meter" aria-hidden="true">
+        <span id="signalBar"></span>
+      </div>
+      <p id="signalState" class="state">Select a network and allow location to begin.</p>
+    </section>
+
+   
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
